@@ -1474,3 +1474,37 @@ section,
 .contact .php-email-form button[type=submit]:hover {
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
+/*--------------------------------------------------------------
+# Lab 8: Services table, lists and media
+--------------------------------------------------------------*/
+.services .services-extra h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.services .services-table {
+  --bs-table-bg: var(--surface-color);
+  margin-bottom: 0;
+}
+
+.services .services-table thead th {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.services .services-extra li {
+  margin-bottom: 6px;
+}
+
+.services .media-item {
+  background-color: var(--surface-color);
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.services .media-item h3 {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
