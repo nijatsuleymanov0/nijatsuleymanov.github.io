@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif !important;
+  color: #222222;
+  background-color: #f8f9fa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif !important;
+  color: #0d3b66 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+}
+
+h1 { font-size: 2.8rem !important; }
+h2 { font-size: 2.1rem !important; text-transform: uppercase; }
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #333333;
+}
+
+.btn, button, input[type="submit"] {
+  background-color: #0d3b66 !important;
+  color: #ffffff !important;
+  border: 2px solid #0d3b66 !important;
+  border-radius: 25px !important;
+  padding: 10px 26px !important;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover, button:hover, input[type="submit"]:hover {
+  background-color: #f95738 !important;
+  border-color: #f95738 !important;
+  transform: translateY(-2px);
+}
+
+.btn:active, button:active, input[type="submit"]:active {
+  transform: scale(0.96);
+  background-color: #c73e22 !important;
+}
+
+a {
+  color: #0d3b66;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+a:hover {
+  color: #f95738 !important;
+  text-decoration: underline;
+}
+
+#about, .about,
+#resume, .resume,
+#portfolio, .portfolio,
+section {
+  padding-top: 75px !important;
+  padding-bottom: 75px !important;
+  margin-bottom: 20px;
+}
+
+.about .content,
+.resume .resume-item,
+.portfolio .portfolio-item,
+.services .service-item,
+.info-item {
+  background: #ffffff;
+  padding: 25px !important;
+  border: 1px solid #e0e6ed;
+  border-radius: 14px !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06) !important;
+}
+
+#header, .header {
+  background-color: #0d3b66 !important;
+  border-bottom: 3px solid #f95738 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  padding: 12px 0 !important;
+}
+
+.navmenu a {
+  color: #ffffff !important;
+}
+
+.scroll-top {
+  background-color: #f95738 !important;
+  border-radius: 50% !important;
+  width: 48px !important;
+  height: 48px !important;
+  box-shadow: 0 4px 10px rgba(249, 87, 56, 0.4) !important;
+}
+
+.progress {
+  height: 12px !important;
+  border-radius: 8px !important;
+  background-color: #e2e8f0 !important;
+}
+
+.progress-bar {
+  background-color: #f95738 !important;
+  border-radius: 8px !important;
+}
+
+section ul:not(.navmenu ul):not(.portfolio-filters) {
+  list-style: none;
+  padding-left: 10px;
+}
+
+section ul:not(.navmenu ul):not(.portfolio-filters) li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 8px;
+}
+
+section ul:not(.navmenu ul):not(.portfolio-filters) li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #f95738;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+section ol {
+  counter-reset: custom-counter;
+  list-style: none;
+  padding-left: 10px;
+}
+
+section ol > li {
+  counter-increment: custom-counter;
+  margin-bottom: 10px;
+  padding-left: 32px;
+  position: relative;
+}
+
+section ol > li::before {
+  content: counter(custom-counter);
+  position: absolute;
+  left: 0;
+  background: #0d3b66;
+  color: #ffffff;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 22px;
+}
+
+section ul ul, section ol ul, section ul ol {
+  margin-top: 6px;
+  border-left: 2px dashed #0d3b66;
+  background-color: #f1f5f9;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+section ul ul li::before {
+  content: "◦" !important;
+  color: #0d3b66 !important;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th {
+  background-color: #0d3b66 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 14px !important;
+  text-align: center !important;
+}
+
+table td {
+  padding: 12px 15px !important;
+  text-align: center !important;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+table tbody tr:hover {
+  background-color: #ffe8e3 !important;
+  transition: background-color 0.2s ease;
+}
