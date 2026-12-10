@@ -113,16 +113,37 @@ section {
   box-shadow: 0 4px 10px rgba(249, 87, 56, 0.4) !important;
 }
 
+.skills .progress,
 .progress {
-  height: 12px !important;
-  border-radius: 8px !important;
-  background-color: #1e293b !important;
+  height: auto !important;
+  min-height: 28px !important;
+  background-color: transparent !important;
+  overflow: visible !important;
+  margin-bottom: 22px !important;
+  border-radius: 0 !important;
 }
 
-.progress-bar {
-  background-color: #f95738 !important;
-  border-radius: 8px !important;
+.skills .skill,
+.progress-item {
+  margin-bottom: 22px !important;
 }
+
+.skills .progress-bar-wrap,
+.progress-bar-wrap {
+  height: 14px !important;
+  background-color: #1e293b !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  margin-top: 6px !important;
+}
+
+.skills .progress-bar,
+.progress-bar {
+  height: 100% !important;
+  background-color: #f95738 !important;
+  border-radius: 10px !important;
+}
+
 
 section ul:not(.navmenu ul):not(.portfolio-filters) {
   list-style: none;
