@@ -2,13 +2,13 @@
 
 body {
   font-family: 'Inter', sans-serif !important;
-  color: #222222;
-  background-color: #f8f9fa;
+  color: #f1f5f9 !important;
+  background-color: #06090f !important;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Montserrat', sans-serif !important;
-  color: #0d3b66 !important;
+  color: #ffffff !important;
   font-weight: 700 !important;
   letter-spacing: 0.5px;
 }
@@ -16,16 +16,33 @@ h1, h2, h3, h4, h5, h6 {
 h1 { font-size: 2.8rem !important; }
 h2 { font-size: 2.1rem !important; text-transform: uppercase; }
 
-p {
-  font-size: 1.05rem;
+p, li, span, strong {
   line-height: 1.75;
-  color: #333333;
+}
+
+.about .content p,
+.about .content li,
+.about .content span,
+.about .content strong,
+.resume .resume-item p,
+.resume .resume-item li,
+.info-item p,
+.info-item h3,
+.info-item h4 {
+  color: #111827 !important;
+}
+
+.about .content h1,
+.about .content h2,
+.about .content h3,
+.about .content h4 {
+  color: #0d3b66 !important;
 }
 
 .btn, button, input[type="submit"] {
-  background-color: #0d3b66 !important;
+  background-color: #f95738 !important;
   color: #ffffff !important;
-  border: 2px solid #0d3b66 !important;
+  border: 2px solid #f95738 !important;
   border-radius: 25px !important;
   padding: 10px 26px !important;
   font-weight: 600;
@@ -33,18 +50,18 @@ p {
 }
 
 .btn:hover, button:hover, input[type="submit"]:hover {
-  background-color: #f95738 !important;
-  border-color: #f95738 !important;
+  background-color: #ffffff !important;
+  color: #0d3b66 !important;
+  border-color: #ffffff !important;
   transform: translateY(-2px);
 }
 
 .btn:active, button:active, input[type="submit"]:active {
   transform: scale(0.96);
-  background-color: #c73e22 !important;
 }
 
 a {
-  color: #0d3b66;
+  color: #38bdf8;
   text-decoration: none;
   transition: color 0.25s ease;
 }
@@ -58,8 +75,8 @@ a:hover {
 #resume, .resume,
 #portfolio, .portfolio,
 section {
-  padding-top: 75px !important;
-  padding-bottom: 75px !important;
+  padding-top: 70px !important;
+  padding-bottom: 70px !important;
   margin-bottom: 20px;
 }
 
@@ -68,17 +85,18 @@ section {
 .portfolio .portfolio-item,
 .services .service-item,
 .info-item {
-  background: #ffffff;
+  background: #ffffff !important;
+  color: #111827 !important;
   padding: 25px !important;
-  border: 1px solid #e0e6ed;
+  border: 1px solid #e2e8f0;
   border-radius: 14px !important;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25) !important;
 }
 
 #header, .header {
   background-color: #0d3b66 !important;
   border-bottom: 3px solid #f95738 !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
   padding: 12px 0 !important;
 }
 
@@ -88,6 +106,7 @@ section {
 
 .scroll-top {
   background-color: #f95738 !important;
+  color: #ffffff !important;
   border-radius: 50% !important;
   width: 48px !important;
   height: 48px !important;
@@ -97,7 +116,7 @@ section {
 .progress {
   height: 12px !important;
   border-radius: 8px !important;
-  background-color: #e2e8f0 !important;
+  background-color: #1e293b !important;
 }
 
 .progress-bar {
@@ -142,7 +161,7 @@ section ol > li::before {
   content: counter(custom-counter);
   position: absolute;
   left: 0;
-  background: #0d3b66;
+  background: #f95738;
   color: #ffffff;
   width: 22px;
   height: 22px;
@@ -154,8 +173,9 @@ section ol > li::before {
 
 section ul ul, section ol ul, section ul ol {
   margin-top: 6px;
-  border-left: 2px dashed #0d3b66;
-  background-color: #f1f5f9;
+  border-left: 2px dashed #f95738;
+  background-color: #f8fafc;
+  color: #111827 !important;
   padding: 8px 15px;
   border-radius: 6px;
 }
@@ -170,7 +190,8 @@ table {
   border-collapse: collapse;
   margin: 25px 0;
   background-color: #ffffff;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  color: #111827 !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
   border-radius: 8px;
   overflow: hidden;
 }
@@ -185,6 +206,7 @@ table th {
 }
 
 table td {
+  color: #111827 !important;
   padding: 12px 15px !important;
   text-align: center !important;
   border-bottom: 1px solid #e2e8f0;
