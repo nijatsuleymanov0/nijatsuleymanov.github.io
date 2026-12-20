@@ -143,35 +143,62 @@
 
         </div>
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="600">
-          <div class="row gy-4">
+        <form id="lab11-contact-form" class="php-email-form" data-aos="fade-up" data-aos-delay="600" novalidate>
+  <div class="row gy-4">
+    <div class="col-md-6">
+      <input type="text" id="firstName" name="firstName" class="form-control" placeholder="First Name" value="Nijat" required>
+      <div class="invalid-feedback d-block" id="firstNameError"></div>
+    </div>
 
-            <div class="col-md-6">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-            </div>
+    <div class="col-md-6">
+      <input type="text" id="lastName" name="lastName" class="form-control" placeholder="Last Name" value="Suleymanov" required>
+      <div class="invalid-feedback d-block" id="lastNameError"></div>
+    </div>
 
-            <div class="col-md-6 ">
-              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-            </div>
+    <div class="col-md-6">
+      <input type="email" id="email" name="email" class="form-control" placeholder="Email Address" value="nijatsuleymanov35@gmail.com" required>
+      <div class="invalid-feedback d-block" id="emailError"></div>
+    </div>
 
-            <div class="col-md-12">
-              <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-            </div>
+    <div class="col-md-6">
+      <input type="tel" id="phone" name="phone" class="form-control" placeholder="Phone Number (+370 6xx xxxxx)" value="+370 626 58204" maxlength="14" required>
+      <div class="invalid-feedback d-block" id="phoneError"></div>
+    </div>
 
-            <div class="col-md-12">
-              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-            </div>
+    <div class="col-md-12">
+      <input type="text" id="address" name="address" class="form-control" placeholder="Address" value="Seimyniskiu g 5" required>
+      <div class="invalid-feedback d-block" id="addressError"></div>
+    </div>
 
-            <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent. Thank you!</div>
+    <div class="col-md-4">
+      <label for="rating1" class="form-label">1. Portfolio Design (1–10)</label>
+      <input type="number" id="rating1" name="rating1" class="form-control" min="1" max="10" value="9" required>
+      <div class="invalid-feedback d-block" id="rating1Error"></div>
+    </div>
 
-              <button type="submit">Send Message</button>
-            </div>
+    <div class="col-md-4">
+      <label for="rating2" class="form-label">2. Content Clarity (1–10)</label>
+      <input type="number" id="rating2" name="rating2" class="form-control" min="1" max="10" value="8" required>
+      <div class="invalid-feedback d-block" id="rating2Error"></div>
+    </div>
 
-          </div>
-        </form><!-- End Contact Form -->
+    <div class="col-md-4">
+      <label for="rating3" class="form-label">3. Overall Impression (1–10)</label>
+      <input type="number" id="rating3" name="rating3" class="form-control" min="1" max="10" value="10" required>
+      <div class="invalid-feedback d-block" id="rating3Error"></div>
+    </div>
+
+    <div class="col-md-12 text-center">
+      <button type="submit" id="submitBtn" class="btn" disabled>Send Message</button>
+      <button type="button" id="clearBtn" class="btn ms-2">Clear</button>
+    </div>
+  </div>
+</form>
+
+<div id="form-result" class="mt-4" style="display: none;">
+  <div id="submitted-data"></div>
+  <div id="average-rating" class="mt-2 fw-bold"></div>
+</div>
 
       </div>
 
@@ -225,6 +252,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
