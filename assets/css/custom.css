@@ -586,3 +586,14 @@ button:disabled,
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.06);
 }
+
+#media,
+.media-section,
+section:has(.section-title) {
+  scroll-margin-top: 96px;
+}
+
+#media .section-title,
+.media-section .section-title {
+  padding-top: 32px;
+}
